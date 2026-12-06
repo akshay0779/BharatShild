@@ -1,0 +1,54 @@
+{
+  "model_version": "rf-if-v1.0-synthetic",
+  "disclaimer": "Model trained and evaluated exclusively on synthetic physics-inspired telemetry. Reported precision, recall, F1, and RUL are research demonstration metrics and are NOT validated on real-world industrial or military equipment.",
+  "feature_names": [
+    "temperature",
+    "vibration",
+    "pressure",
+    "oil_level",
+    "rpm",
+    "current_load"
+  ],
+  "isolation_forest_metrics": {
+    "precision": 0.9707,
+    "recall": 0.7952,
+    "f1": 0.8742,
+    "accuracy": 0.8856,
+    "confusion_matrix": [
+      [
+        610,
+        15
+      ],
+      [
+        128,
+        497
+      ]
+    ]
+  },
+  "random_forest_metrics": {
+    "precision": 0.9968,
+    "recall": 0.9872,
+    "f1": 0.992,
+    "accuracy": 0.992,
+    "confusion_matrix": [
+      [
+        623,
+        2
+      ],
+      [
+        8,
+        617
+      ]
+    ],
+    "train_samples": 3750,
+    "test_samples": 1250,
+    "feature_importances": {
+      "temperature": 0.3235,
+      "vibration": 0.2759,
+      "pressure": 0.1964,
+      "oil_level": 0.0843,
+      "rpm": 0.047,
+      "current_load": 0.0728
+    }
+  }
+}

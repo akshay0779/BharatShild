@@ -1,0 +1,331 @@
+/* FLEETMIND AI — Dark Industrial Command-Centre Theme */
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #F1F5F9;
+}
+
+/* Stop Streamlit fragment rerun fade/dimming effect */
+[data-stale="true"],
+.element-container[data-stale="true"],
+div[data-testid="stVerticalBlock"][data-stale="true"],
+div[data-testid="stPlotlyChart"] {
+    opacity: 1 !important;
+    transition: none !important;
+    animation: none !important;
+}
+
+.stApp {
+    background: transparent !important;
+}
+
+[data-testid="stAppViewContainer"],
+[data-testid="stHeader"] {
+    background: transparent !important;
+    position: relative;
+    z-index: 1;
+}
+
+[data-testid="stMain"] {
+    background: transparent !important;
+    position: relative;
+    z-index: 1;
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    width: 100% !important;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: rgba(13, 20, 33, 0.90) !important;
+    border-right: 1px solid #25354A;
+    z-index: 2;
+}
+
+[data-testid="stMainBlockContainer"],
+.block-container {
+    width: 100% !important;
+    max-width: 1680px !important;
+    padding-top: 1.1rem !important;
+    padding-bottom: 2rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+}
+
+/* Header command bar */
+.fm-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background-color: #111B2A;
+    border: 1px solid #25354A;
+    border-radius: 8px;
+    padding: 12px 18px;
+    margin-bottom: 16px;
+}
+
+.fm-header-left {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.fm-breadcrumb {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #94A3B8;
+    font-weight: 600;
+}
+
+.fm-page-title {
+    font-size: 1.32rem;
+    font-weight: 700;
+    color: #F1F5F9;
+    margin: 0;
+    line-height: 1.25;
+}
+
+.fm-header-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.fm-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid #25354A;
+    background-color: #162235;
+    color: #F1F5F9;
+}
+
+.fm-pill-live {
+    border-color: rgba(34, 197, 94, 0.45);
+    color: #22C55E;
+}
+
+.fm-pill-paused {
+    border-color: rgba(245, 166, 35, 0.45);
+    color: #F5A623;
+}
+
+.fm-pill-sim {
+    border-color: rgba(39, 216, 242, 0.45);
+    color: #27D8F2;
+}
+
+.fm-pill-alert {
+    border-color: rgba(239, 68, 68, 0.55);
+    color: #EF4444;
+    background-color: rgba(239, 68, 68, 0.10);
+}
+
+/* KPI & Command Cards */
+.fm-card {
+    background-color: rgba(17, 27, 42, 0.90);
+    border: 1px solid #25354A;
+    border-radius: 8px;
+    padding: 14px 16px;
+    transition: border-color 0.18s ease;
+}
+
+.fm-card:hover {
+    border-color: #36506E;
+}
+
+.fm-card-elevated {
+    background-color: rgba(22, 34, 53, 0.92);
+    border: 1px solid #25354A;
+    border-radius: 8px;
+    padding: 14px 16px;
+}
+
+.fm-kpi-label {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #94A3B8;
+    font-weight: 600;
+    margin-bottom: 6px;
+    white-space: normal;
+    word-break: normal;
+}
+
+.fm-kpi-value {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #F1F5F9;
+    line-height: 1.15;
+    white-space: nowrap;
+}
+
+.fm-kpi-sub {
+    font-size: 0.75rem;
+    color: #94A3B8;
+    margin-top: 6px;
+}
+
+/* Status badges */
+.fm-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.fm-badge-green {
+    background-color: rgba(34, 197, 94, 0.14);
+    color: #22C55E;
+    border: 1px solid rgba(34, 197, 94, 0.4);
+}
+
+.fm-badge-amber {
+    background-color: rgba(245, 166, 35, 0.14);
+    color: #F5A623;
+    border: 1px solid rgba(245, 166, 35, 0.4);
+}
+
+.fm-badge-red {
+    background-color: rgba(239, 68, 68, 0.14);
+    color: #EF4444;
+    border: 1px solid rgba(239, 68, 68, 0.45);
+}
+
+.fm-badge-cyan {
+    background-color: rgba(39, 216, 242, 0.12);
+    color: #27D8F2;
+    border: 1px solid rgba(39, 216, 242, 0.35);
+}
+
+.fm-badge-grey {
+    background-color: rgba(100, 116, 139, 0.16);
+    color: #94A3B8;
+    border: 1px solid rgba(100, 116, 139, 0.35);
+}
+
+/* Sensor reading card */
+.fm-sensor-card {
+    background-color: #111B2A;
+    border: 1px solid #25354A;
+    border-radius: 8px;
+    padding: 9px 11px;
+    margin-bottom: 6px;
+}
+
+.fm-sensor-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 2px;
+}
+
+.fm-sensor-card.warning {
+    border-left: 3px solid #F5A623;
+}
+
+.fm-sensor-card.critical {
+    border-left: 3px solid #EF4444;
+    background-color: rgba(239, 68, 68, 0.06);
+}
+
+.fm-sensor-card.healthy {
+    border-left: 3px solid #22C55E;
+}
+
+.fm-sensor-title {
+    font-size: 0.76rem;
+    color: #94A3B8;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.fm-sensor-val {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #F1F5F9;
+    margin: 2px 0;
+}
+
+.fm-sensor-range {
+    font-size: 0.72rem;
+    color: #94A3B8;
+}
+
+/* Kanban column headers */
+.fm-kanban-header {
+    background-color: #162235;
+    border: 1px solid #25354A;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* Sidebar branding */
+.fm-sidebar-brand {
+    background-color: #111B2A;
+    border: 1px solid #25354A;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.fm-sidebar-logo {
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: #27D8F2;
+}
+
+.fm-sidebar-desc {
+    font-size: 0.74rem;
+    color: #94A3B8;
+    margin-top: 3px;
+    line-height: 1.35;
+}
+
+.fm-disclaimer-box {
+    background-color: #111B2A;
+    border: 1px solid #25354A;
+    border-left: 3px solid #4285F4;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 0.80rem;
+    color: #94A3B8;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+/* Clean Streamlit buttons & inputs */
+.stButton > button {
+    border-radius: 6px;
+    border: 1px solid #25354A;
+    font-weight: 600;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.stButton > button:hover {
+    border-color: #27D8F2;
+}
+
+div[data-testid="stDataFrame"] {
+    border: 1px solid #25354A;
+    border-radius: 8px;
+}
